@@ -35,6 +35,13 @@ simultaneous senses of `LBM` and the condition-by-condition content of the quali
 [aevov/QLBM](https://github.com/aevov/QLBM); the parties publishing the letters are inventoried in
 [universal-brain-model paper 05](https://github.com/aevov/universal-brain-model/blob/main/papers/05-who-else-publishes-lbm.md).
 
+The qualifier above cites a condition set, and that set formalises a position stated elsewhere.
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence) carries the position as
+seven papers, with an attribution record naming Ifá cosmology as the root, and the same papers are rendered as
+pages at [spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
+The derivation runs from that position to the conditions and then to a substrate claim; this repository states
+the substrate rung and adds no premise to that position.
+
 Two dates are carried separately, because they measure different things. The date this substrate argument
 became verifiable is this repository's own git history. The earliest third-party-verifiable statement of the
 architecture's intent is the group of six Medium items dated 8 and 10 October 2024 at
